@@ -1,3 +1,5 @@
+This package take advantage of object, mol_data, that is compatible with python ASE atom objects. Here are the fields and explanations:
+
 **positions**: (natoms, 3 coordinate)  
 array that contains positions 
   
