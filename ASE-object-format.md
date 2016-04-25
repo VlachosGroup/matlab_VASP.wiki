@@ -16,5 +16,5 @@ array of basis vector lattice: string showing how positions are written. 'direct
 **coordinate positions**: (image#, natoms, 3 coordinate)  
 array that contains positions for various images. Used for XDATCAR/NEB output reading and vibrational vector visualiation  
 
-connectivity: (natoms, natoms)  
+**connectivity**: (natoms, natoms)  
 array of connectivity matrix based on the bonds shown in materials studio xsd file.
