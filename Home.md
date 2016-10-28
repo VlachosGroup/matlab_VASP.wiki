@@ -4,4 +4,3 @@ Welcome to the matlab_VASP wiki!
 
 - Link to [VASP website](https://www.vasp.at/)
 - For submission files and other resources, see group VASP fodler in SugarSync.
-- See sidebar to navigate to other pages
