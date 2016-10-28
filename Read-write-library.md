@@ -13,7 +13,7 @@
 | VASPoutput_to_XSD_XTD.m | overarching function that converts CONTCAR/POSCAR/XDATCAR to materials studio file |
 | XSD_Read_grep.m | read materials studio file. use grep function |
 | XSD_Read_html.m | read materials studio file. use html reading function that MATLAB has. Significantly slower than one using grep, but more reliable for reading other infos that grep does not read as object is outputted. |
-XSD_to_VASPinput.m: overarching function that converts xsd to vasp input. |
+| XSD_to_VASPinput.m | overarching function that converts xsd to vasp input. |
 | XSD_Write.m | write XSD material studio file using html function in matlab |
 | XTD_Write.m** | write XTD material studio animiation file using html function in matlab |
 | XYZ_Read.m** | read xyz file. |
