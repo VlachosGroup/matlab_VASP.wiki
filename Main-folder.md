@@ -1,6 +1,7 @@
 Scripts in Main folder contains several frequently used function that uses the library scripts:
 
 | file (*.m) | description |
+| --- | --- |
 | XSD_to_VASPinput_opt_vib.m | convert xsd to vasp input including geometric optimizationa and vibrational frequency calculation  |
 | xyz_to_VASP.m | convert xyz file to POSCAR/CONTCAR file |  
 | VASP_to_XSD_XTD.m | convert VASP output (CONTCAR/POSCAR/XDATCAR) to materials studio file (XSD)  |
